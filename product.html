@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Xiaomi 17 pro max — ElectroMart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">ElectroMart</a>
+      <nav class="main-nav">
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html">О нас</a>
+        <a href="contact.html">Контакты</a>
+        <a href="cart.html" class="cart-link">Корзина (₸0)</a>
+      </nav>
+      <form class="search" action="#" method="get">
+        <input type="search" name="q" placeholder="Поиск товаров...">
+      </form>
+    </div>
+  </header>
+
+  <main class="container product-page">
+    <div class="product-top">
+      <div class="product-gallery">
+        <img src="xiaomi1.webp" alt="product">
+      </div>
+      <div class="product-info">
+        <h1>Xiaomi 17 pro max</h1>
+        <p class="sku">Артикул: EM-1001</p>
+        <p class="price-large">₸999 990</p>
+        <p class="short-desc">Флагманский смартфон с отличной камерой и долгоиграющим аккумулятором.</p>
+        <form action="cart.html" method="get">
+          <label>Количество</label>
+          <select name="qty">
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+          </select>
+          <button class="btn" type="submit">Добавить в корзину</button>
+        </form>
+
+        <ul class="specs">
+          <li>Экран: 6.7" OLED</li>
+          <li>Память: 256 ГБ</li>
+          <li>Аккумулятор: 5000 мА·ч</li>
+        </ul>
+      </div>
+    </div>
+
+    <section class="product-description">
+      <h2>Описание</h2>
+      <p>Подробное описание товара, преимущества, комплектация и т.д.</p>
+    </section>
+
+    <section class="product-reviews">
+      <h2>Отзывы покупателей</h2>
+      <!-- Существующие отзывы (пример) -->
+      <article class="review">
+        <div class="review-head">
+          <strong>Алексей</strong>
+          <span class="rating">★★★★☆</span>
+          <span class="date">2025-08-12</span>
+        </div>
+        <p>Хороший телефон, камера отличная. Доставка была быстрой.</p>
+      </article>
+
+      <article class="review">
+        <div class="review-head">
+          <strong>Мария</strong>
+          <span class="rating">★★★★★</span>
+          <span class="date">2025-07-03</span>
+        </div>
+        <p>Я довольна покупкой, батарея держит целый день при активном использовании.</p>
+      </article>
+
+      <!-- Форма добавления отзыва (только фронтенд) -->
+      <form class="review-form" action="#" method="post">
+        <h3>Оставить отзыв</h3>
+        <label>Имя</label>
+        <input type="text" name="name" required>
+        <label>Рейтинг</label>
+        <select name="rating">
+          <option>5</option>
+          <option>4</option>
+          <option>3</option>
+          <option>2</option>
+          <option>1</option>
+        </select>
+        <label>Комментарий</label>
+        <textarea name="comment" rows="4"></textarea>
+        <button class="btn" type="submit">Отправить</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© ElectroMart — все права защищены.</p>
+    </div>
+  </footer>
+</body>
+</html>

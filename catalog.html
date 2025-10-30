@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Каталог — ElectroMart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">ElectroMart</a>
+      <nav class="main-nav">
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html">О нас</a>
+        <a href="contact.html">Контакты</a>
+        <a href="cart.html" class="cart-link">Корзина (₸0)</a>
+      </nav>
+      <form class="search" action="#" method="get">
+        <input type="search" name="q" placeholder="Поиск товаров...">
+      </form>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="catalog-grid">
+      <aside class="filters">
+        <h3>Фильтры</h3>
+        <form>
+          <label>Категория</label>
+          <select>
+            <option>Все</option>
+            <option>Смартфоны</option>
+            <option>Ноутбуки</option>
+            <option>Аксессуары</option>
+          </select>
+          <label>Цена</label>
+          <input type="range" min="0" max="1000000" value="500000">
+          <button class="btn" type="submit">Показать</button>
+        </form>
+      </aside>
+
+      <section class="catalog">
+        <h2>Каталог товаров</h2>
+        <div class="products-grid">
+          <!-- Повторяющиеся карточки товаров -->
+          <article class="product-card">
+            <img src="xiaomi.webp" alt="Phone">
+            <h3>Xiaomi 17 pro max</h3>
+            <p class="price">₸999 990</p>
+            <div class="card-actions">
+              <a href="product.html" class="btn small">Подробнее</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img src="acer.webp" alt="Laptop">
+            <h3>Acer Nitro V15</h3>
+            <p class="price">₸399 990</p>
+            <div class="card-actions">
+              <a href="product1.html" class="btn small">Подробнее</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img src="samsa.webp" alt="Headphones">
+            <h3>Samsung galaxy tab s9</h3>
+            <p class="price">₸449 990</p>
+            <div class="card-actions">
+              <a href="product2.html" class="btn small">Подробнее</a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© ElectroMart — все права защищены.</p>
+    </div>
+  </footer>
+</body>
+</html>
